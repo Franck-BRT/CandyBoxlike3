@@ -1,0 +1,28 @@
+{
+  "name": "candybox3",
+  "version": "3.0.0",
+  "description": "Candy Box 3 - An incremental game about candies... and AI consciousness",
+  "main": "index.html",
+  "scripts": {
+    "serve": "python3 serve.py",
+    "start": "python3 serve.py"
+  },
+  "keywords": [
+    "game",
+    "incremental",
+    "idle",
+    "candybox",
+    "ai",
+    "consciousness",
+    "philosophical"
+  ],
+  "author": "Franck-BRT",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Franck-BRT/CandyBoxlike3"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

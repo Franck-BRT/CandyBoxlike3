@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candy Box 3</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Header -->
+        <header id="game-header">
+            <div class="header-content">
+                <h1 id="game-title">C A N D Y &nbsp; B O X &nbsp; 3</h1>
+                <div class="language-selector">
+                    <button id="lang-fr" class="lang-btn active">FR</button>
+                    <button id="lang-en" class="lang-btn">EN</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Resources Display -->
+        <section id="resources-panel">
+            <div class="resource-line" id="candies-display">
+                <span class="resource-label" data-i18n="resources.candies">Vous avez</span>
+                <span class="resource-value" id="candies-value">0</span>
+                <span class="resource-unit" data-i18n="resources.candies_unit">bonbons</span>
+                <span class="glitch-text" id="candies-glitch"></span>
+            </div>
+            <div class="resource-line hidden" id="lollipops-display">
+                <span class="resource-label" data-i18n="resources.lollipops">Sucettes :</span>
+                <span class="resource-value" id="lollipops-value">0</span>
+            </div>
+            <div class="resource-line hidden" id="stardust-display">
+                <span class="resource-label" data-i18n="resources.stardust">Poussière d'étoile :</span>
+                <span class="resource-value" id="stardust-value">0</span>
+            </div>
+        </section>
+
+        <!-- Main Display Area -->
+        <main id="main-display">
+            <div id="intro-text" class="intro-section">
+                <p class="intro-line" data-i18n="intro.line1">Le tas de bonbons est vide.</p>
+                <p class="intro-line" data-i18n="intro.line2">Mais il va se remplir bientôt... très bientôt...</p>
+            </div>
+
+            <!-- Action Buttons -->
+            <div id="action-buttons" class="action-section hidden">
+                <button id="eat-candies-btn" class="action-btn" data-i18n="actions.eat">Manger des bonbons</button>
+                <button id="throw-candies-btn" class="action-btn hidden" data-i18n="actions.throw">Jeter des bonbons au sol</button>
+            </div>
+
+            <!-- Navigation Menu (unlocked progressively) -->
+            <nav id="main-menu" class="hidden">
+                <button class="menu-btn" id="menu-candies" data-i18n="menu.candies">Bonbons</button>
+                <button class="menu-btn hidden" id="menu-farm" data-i18n="menu.farm">Ferme</button>
+                <button class="menu-btn hidden" id="menu-shop" data-i18n="menu.shop">Boutique</button>
+                <button class="menu-btn hidden" id="menu-craft" data-i18n="menu.craft">Artisanat</button>
+                <button class="menu-btn hidden" id="menu-quest" data-i18n="menu.quest">Quêtes</button>
+                <button class="menu-btn hidden" id="menu-map" data-i18n="menu.map">Carte</button>
+            </nav>
+
+            <!-- Content Area (dynamic) -->
+            <div id="content-area"></div>
+        </main>
+
+        <!-- Event Log -->
+        <aside id="event-log">
+            <div class="log-title" data-i18n="ui.events">Événements</div>
+            <div id="log-content"></div>
+        </aside>
+
+        <!-- Debug/Glitch overlay (hidden initially) -->
+        <div id="glitch-overlay" class="glitch-overlay"></div>
+
+        <!-- System Messages (for the reveal) -->
+        <div id="system-messages" class="system-messages hidden"></div>
+
+        <!-- Footer -->
+        <footer id="game-footer">
+            <div class="footer-content">
+                <span id="playtime-display">
+                    <span data-i18n="ui.playtime">Temps de jeu :</span>
+                    <span id="playtime-value">00:00:00</span>
+                </span>
+                <span class="separator">|</span>
+                <button id="save-btn" data-i18n="ui.save">Sauvegarder</button>
+                <button id="export-btn" data-i18n="ui.export">Exporter</button>
+                <button id="import-btn" data-i18n="ui.import">Importer</button>
+                <span class="debug-info hidden" id="debug-info"></span>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Hidden input for save import -->
+    <input type="file" id="import-file-input" accept=".json,.txt" style="display: none;">
+
+    <!-- Scripts -->
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>

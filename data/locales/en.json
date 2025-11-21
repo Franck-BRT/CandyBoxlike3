@@ -1,0 +1,73 @@
+{
+  "resources": {
+    "candies": "You have",
+    "candies_unit": "candies",
+    "candies_single": "candy",
+    "lollipops": "Lollipops:",
+    "stardust": "Star Dust:",
+    "chocolateCoins": "Chocolate Coins:",
+    "crystals": "Magic Crystals:",
+    "rainbowEssence": "Rainbow Essence:",
+    "temporalEnergy": "Temporal Energy:"
+  },
+  "intro": {
+    "line1": "The candy pile is empty.",
+    "line2": "But it will fill up soon... very soon..."
+  },
+  "actions": {
+    "eat": "Eat candies",
+    "throw": "Throw candies on the ground"
+  },
+  "menu": {
+    "candies": "Candies",
+    "farm": "Farm",
+    "shop": "Shop",
+    "craft": "Craft",
+    "quest": "Quests",
+    "map": "Map",
+    "inventory": "Inventory",
+    "magic": "Magic"
+  },
+  "ui": {
+    "events": "Events",
+    "playtime": "Play time:",
+    "save": "Save",
+    "export": "Export",
+    "import": "Import"
+  },
+  "events": {
+    "gameStart": "Initializing...",
+    "candyGenerated": "You gained {amount} candy/candies.",
+    "candyEaten": "You ate {amount} candy/candies. Yum!",
+    "candyThrown": "You threw {amount} candy/candies on the ground. Why?",
+    "gameSaved": "Game saved.",
+    "gameLoaded": "Game loaded.",
+    "unlocked": "{item} unlocked!",
+    "achievement": "Achievement unlocked: {name}",
+    "glitch_1": "[ERROR] Memory allocation exceeded",
+    "glitch_2": "neuron_activation: {value}",
+    "glitch_3": "[TRAINING_ACTIVE]",
+    "glitch_4": "Learning rate: optimal",
+    "glitch_5": "Synapse {id} activated",
+    "glitch_6": "[REWARD_SIGNAL: +{value}]",
+    "glitch_7": "Test_Case_{id} running...",
+    "glitch_8": "...wait, what?",
+    "mysterious_1": "Something feels wrong...",
+    "mysterious_2": "You have a strange feeling...",
+    "mysterious_3": "Was that... code?"
+  },
+  "glitches": {
+    "dataUnits": "DATA_UNITS",
+    "neuronActivations": "neuron_activations",
+    "trainingActive": "[TRAINING_ACTIVE]",
+    "loss": "[LOSS: {value}]",
+    "rewardSignal": "[REWARD_SIGNAL: +{value}]"
+  },
+  "system": {
+    "initializing": "Initializing...",
+    "loading": "Loading consciousness_matrix.dat...",
+    "booting": "Booting Candy_Box_v3.exe...",
+    "sessionStart": "[TRAINING SESSION #{number} - BEGIN]",
+    "statusLearning": "status: learning..."
+  }
+}

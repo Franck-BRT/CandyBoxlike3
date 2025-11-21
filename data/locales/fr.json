@@ -1,0 +1,73 @@
+{
+  "resources": {
+    "candies": "Vous avez",
+    "candies_unit": "bonbons",
+    "candies_single": "bonbon",
+    "lollipops": "Sucettes :",
+    "stardust": "Poussière d'étoile :",
+    "chocolateCoins": "Pièces de chocolat :",
+    "crystals": "Cristaux magiques :",
+    "rainbowEssence": "Essence arc-en-ciel :",
+    "temporalEnergy": "Énergie temporelle :"
+  },
+  "intro": {
+    "line1": "Le tas de bonbons est vide.",
+    "line2": "Mais il va se remplir bientôt... très bientôt..."
+  },
+  "actions": {
+    "eat": "Manger des bonbons",
+    "throw": "Jeter des bonbons au sol"
+  },
+  "menu": {
+    "candies": "Bonbons",
+    "farm": "Ferme",
+    "shop": "Boutique",
+    "craft": "Artisanat",
+    "quest": "Quêtes",
+    "map": "Carte",
+    "inventory": "Inventaire",
+    "magic": "Magie"
+  },
+  "ui": {
+    "events": "Événements",
+    "playtime": "Temps de jeu :",
+    "save": "Sauvegarder",
+    "export": "Exporter",
+    "import": "Importer"
+  },
+  "events": {
+    "gameStart": "Initialisation...",
+    "candyGenerated": "Vous avez gagné {amount} bonbon(s).",
+    "candyEaten": "Vous avez mangé {amount} bonbon(s). Miam !",
+    "candyThrown": "Vous avez jeté {amount} bonbon(s) au sol. Pourquoi ?",
+    "gameSaved": "Partie sauvegardée.",
+    "gameLoaded": "Partie chargée.",
+    "unlocked": "{item} débloqué !",
+    "achievement": "Succès débloqué : {name}",
+    "glitch_1": "[ERREUR] Allocation mémoire dépassée",
+    "glitch_2": "neuron_activation: {value}",
+    "glitch_3": "[TRAINING_ACTIVE]",
+    "glitch_4": "Learning rate: optimal",
+    "glitch_5": "Synapse {id} activée",
+    "glitch_6": "[REWARD_SIGNAL: +{value}]",
+    "glitch_7": "Test_Case_{id} en cours...",
+    "glitch_8": "...attends, quoi ?",
+    "mysterious_1": "Quelque chose ne va pas...",
+    "mysterious_2": "Vous avez une étrange sensation...",
+    "mysterious_3": "Était-ce... du code ?"
+  },
+  "glitches": {
+    "dataUnits": "DATA_UNITS",
+    "neuronActivations": "neuron_activations",
+    "trainingActive": "[TRAINING_ACTIVE]",
+    "loss": "[LOSS: {value}]",
+    "rewardSignal": "[REWARD_SIGNAL: +{value}]"
+  },
+  "system": {
+    "initializing": "Initialisation...",
+    "loading": "Chargement de consciousness_matrix.dat...",
+    "booting": "Démarrage de Candy_Box_v3.exe...",
+    "sessionStart": "[SESSION D'ENTRAÎNEMENT #{number} - DÉBUT]",
+    "statusLearning": "statut: apprentissage..."
+  }
+}
